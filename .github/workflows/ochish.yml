@@ -1,0 +1,8 @@
+on: push
+permissions: {contents: write}
+jobs:
+  ochish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: unzip -o *.zip && rm *.zip && git add -A && git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -m loyiha && git push
